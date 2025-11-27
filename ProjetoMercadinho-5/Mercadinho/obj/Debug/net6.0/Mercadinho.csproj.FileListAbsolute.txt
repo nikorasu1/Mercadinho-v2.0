@@ -1,0 +1,185 @@
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+C:\Users\leia1\source\repos\Mercadinho\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+D:\2024\Programming\C#\ProjetoMercadinho\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+D:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+E:\2024\Programming\C#\MercadinhoVers\ProjetoMercadinho-3\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+E:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-4\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+D:\2024\Programming\C#\Projetos\MercadinhoVers\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+F:\lp2\ProjetoMercadinho-5\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+D:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+E:\2024\Programming\C#\Projetos\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\MySqlConnector.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.Up2Date
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+C:\Users\leia1\Downloads\IFSP2024_LP2_CTII248_B4E1_G00\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.exe
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.deps.json
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.runtimeconfig.json
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Mercadinho.pdb
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\MySqlConnector.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\bin\Debug\net6.0\System.Diagnostics.DiagnosticSource.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.AssemblyReference.cache
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfoInputs.cache
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.AssemblyInfo.cs
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.CoreCompileInputs.cache
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.csproj.Up2Date
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\refint\Mercadinho.dll
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.pdb
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\Mercadinho.genruntimeconfig.cache
+C:\Users\leia1\OneDrive\Documentos\Mercadinho BDD\ProjetoMercadinho-5\Mercadinho\obj\Debug\net6.0\ref\Mercadinho.dll
